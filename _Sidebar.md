@@ -3,4 +3,5 @@
 - [Cart alerts](Cart-Alerts)
 - [Matching and bundles](Matching-and-Bundles)
 - [Quality and security](Quality-and-Security)
+- [Privacy policy for 1.3](Privacy-Policy)
 - [Repository](https://github.com/sev7enITA/crosslock)
