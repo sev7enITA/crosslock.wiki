@@ -1,0 +1,1 @@
+CrossLock checks the games in your Steam and GOG carts against your library on the other store. Open the cart and look for the **CrossLock cart check** panel above the items.
