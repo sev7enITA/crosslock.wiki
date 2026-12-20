@@ -2,7 +2,7 @@ CrossLock first uses store product identifiers when it can identify a product an
 
 For a bundle, compare the affected games and editions individually. If a listing exposes its components, CrossLock can flag a game you own within that bundle. The bundle can still include new games or DLC. If the contents are unavailable, CrossLock reports incomplete coverage where it can identify that gap.
 
-On supported product and bundle pages, a verified match can temporarily lock that offer’s purchase control until you review the warning and check the confirmation box. In the cart, CrossLock displays the advisory panel and leaves the store’s controls available.
+In the 1.3.0 candidate, product pages, bundles and carts use an advisory panel. Purchase and checkout controls remain available.
 
 - [Cart alerts](Cart-Alerts)
 - [Catalog sources and update process](https://github.com/sev7enITA/crosslock#catalog-mapping)

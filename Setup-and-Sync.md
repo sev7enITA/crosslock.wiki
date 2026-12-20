@@ -1,4 +1,10 @@
-## Install CrossLock
+## Set up the 1.3.0 candidate
+
+For the reviewed candidate with private cart alerts, follow the [English setup guide](https://github.com/sev7enITA/crosslock/blob/codex/chrome-web-store-1.3.0/docs/setup-and-use.md). Enable checks, sync Steam when needed, and import a local list of GOG titles. Reload the libraries after 24 hours or a browser restart. See the [privacy policy](Privacy-Policy).
+
+## Set up earlier builds
+
+### Install CrossLock
 
 1. Download the [1.2.0 development source ZIP](https://github.com/sev7enITA/crosslock/archive/refs/heads/main.zip) and extract it to a folder you can keep. The packaged [1.1.0 release](https://github.com/sev7enITA/crosslock/releases/tag/v1.1.0) covers product and bundle pages.
 2. Open `chrome://extensions` in Chrome or `vivaldi://extensions` in Vivaldi. Enable **Developer mode**, choose **Load unpacked**, and select the folder containing `manifest.json`.

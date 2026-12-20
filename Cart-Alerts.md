@@ -2,7 +2,7 @@
 
 1. Add the game using the store’s normal **Add to cart** control.
 2. Open the [Steam cart](https://store.steampowered.com/cart/) or [GOG checkout](https://www.gog.com/checkout).
-3. Look above the cart items for **CrossLock cart check**. The notice is part of the web page, so you can keep the extension popup closed.
+3. Look above the cart items for **CrossLock cart check**. In 1.3.0, the notice is embedded above the cart items in an isolated extension panel. You can keep the extension popup closed. Store scripts can see the panel is present.
 
 | You have the game on | You add it to | The panel can show |
 | --- | --- | --- |
