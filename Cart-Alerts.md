@@ -11,6 +11,10 @@
 
 For example, add *CrossCode* to your GOG cart if it is already in your synced Steam library. When you open the cart, look for **CrossCode · Verified product match** below the heading.
 
+![CrossLock banner showing CrossCode already in the Steam library](https://raw.githubusercontent.com/wiki/sev7enITA/crosslock/images/gog-cart-alert.png)
+
+Example captured from a Chromium test with a synthetic library.
+
 ## What to do next
 
 - **Verified product match** means CrossLock matched the two store IDs and found the corresponding product in your saved library.
