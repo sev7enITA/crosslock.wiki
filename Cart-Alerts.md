@@ -15,6 +15,12 @@ For example, add *CrossCode* to your GOG cart if it is already in your synced St
 
 Example captured from a Chromium test with a synthetic library.
 
+## When ownership data changes
+
+CrossLock recognizes supported cart pages by their addresses and rechecks when cart items change. It compares with the Steam snapshot you synced or the GOG list you imported. Opening the cart does not sync an account. Public catalog lookups can help identify bundle contents.
+
+The panel shows the date of the library sync or import. A no-match result only describes that saved snapshot. Recent purchases or titles absent from your GOG list can be missing. If the check is inconclusive, use the panel link to open CrossLock and sync Steam or import an updated GOG list. The open cart updates after the library changes.
+
 ## What to do next
 
 - **Verified product match** means CrossLock matched the two store IDs and found the corresponding product in your saved library.
