@@ -1,6 +1,8 @@
 ## Set up the 1.3.0 candidate
 
-For the reviewed candidate with private cart alerts, follow the [English setup guide](https://github.com/sev7enITA/crosslock/blob/codex/chrome-web-store-1.3.0/docs/setup-and-use.md). Enable checks, sync Steam when needed, and import a local list of GOG titles. Reload the libraries after 24 hours or a browser restart. See the [privacy policy](Privacy-Policy).
+For the reviewed candidate with private cart alerts, follow the [English setup guide](https://github.com/sev7enITA/crosslock/blob/codex/chrome-web-store-1.3.0/docs/setup-and-use.md). Enable checks, sync Steam when needed, and import a local list of GOG titles. Reload the libraries after 24 hours or a browser restart. In the current candidate, you can optionally remember SteamID64 on that device. The API key remains required for each sync. See the [privacy policy](Privacy-Policy).
+
+Windows, macOS and Linux use the same Chromium package. Chrome for phones can send installation to a desktop. Vivaldi for Android supports extensions and CrossLock still needs device testing. [Browser compatibility](https://github.com/sev7enITA/crosslock/blob/codex/chrome-web-store-1.3.0/docs/setup-and-use.md#browser-compatibility).
 
 ## Set up earlier builds
 
