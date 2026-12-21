@@ -1,6 +1,6 @@
 ## Install CrossLock 1.3.0 from GitHub
 
-1. Download the [candidate source ZIP from `main`](https://github.com/sev7enITA/crosslock/archive/refs/heads/main.zip) and extract it to a folder you can keep.
+1. Download the [CrossLock 1.3.0 package](https://github.com/sev7enITA/crosslock/releases/download/v1.3.0/crosslock-1.3.0-chrome-web-store.zip) and extract it to a folder you can keep.
 2. On desktop Chrome, open `chrome://extensions`. On Vivaldi, open `vivaldi://extensions`.
 3. Enable **Developer mode** and select **Load unpacked**. Select the extracted folder containing `manifest.json`.
 4. Open **CrossLock** from the toolbar or extensions menu. Read the disclosure and select **Enable store checks**.

@@ -21,6 +21,8 @@ CrossLock recognizes supported cart pages by their addresses and rechecks when c
 
 The panel shows the date of the library sync or import. A no-match result only describes that saved snapshot. Recent purchases or titles absent from your GOG list can be missing. If the check is inconclusive, use the panel link to open CrossLock and sync Steam or import an updated GOG list. The open cart updates after the library changes.
 
+The 1.3.0 signed-in tests on Vivaldi for macOS verified both directions without reloading the cart. Importing the GOG sample surfaced *Prey* (2017) as a **Verified product match** in Steam. Syncing Steam surfaced *Alien: Isolation* as a **Catalog match, edition unverified** in GOG.
+
 ## What to do next
 
 - **Verified product match** means CrossLock matched the two store IDs and found the corresponding product in your saved library.

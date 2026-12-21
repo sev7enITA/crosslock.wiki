@@ -1,12 +1,12 @@
-CrossLock helps you avoid buying the same game on Steam and GOG. When you open a supported cart, **CrossLock cart check** compares its items with the library you already loaded from the other store. The panel updates as items change.
+CrossLock helps you avoid buying the same game on Steam and GOG. When you open a supported cart, **CrossLock cart check** compares its items with the library you loaded from the other store. The panel updates as items change and after you sync or import the opposite library.
 
 ## Install on desktop
 
-1. Download and extract the [1.3.0 candidate source ZIP from `main`](https://github.com/sev7enITA/crosslock/archive/refs/heads/main.zip).
+1. Download and extract the [CrossLock 1.3.0 package](https://github.com/sev7enITA/crosslock/releases/download/v1.3.0/crosslock-1.3.0-chrome-web-store.zip).
 2. Open `chrome://extensions` in Chrome or `vivaldi://extensions` in Vivaldi. Turn on **Developer mode**, choose **Load unpacked** and select the folder containing `manifest.json`.
 3. Open CrossLock, read the disclosure and select **Enable store checks**. [Install and load both libraries](Setup-and-Sync)
 
-The GitHub source candidate includes the cart feature. The [packaged 1.1.0 release](https://github.com/sev7enITA/crosslock/releases/tag/v1.1.0) covers product and bundle pages. Chrome Web Store release is pending.
+Read the [1.3.0 release notes](https://github.com/sev7enITA/crosslock/releases/tag/v1.3.0) for changes since the previous release.
 
 ## Supported platforms
 

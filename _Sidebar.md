@@ -4,4 +4,5 @@
 - [Matching and bundles](Matching-and-Bundles)
 - [Quality and security](Quality-and-Security)
 - [Privacy policy for 1.3](Privacy-Policy)
+- [Changelog](https://github.com/sev7enITA/crosslock/blob/main/CHANGELOG.md)
 - [Repository](https://github.com/sev7enITA/crosslock)
